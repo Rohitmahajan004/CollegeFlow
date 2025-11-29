@@ -1,0 +1,105 @@
+:root {
+  /* Modern HSL Color Palette - Compatible with Bootstrap if needed, or for custom components */
+  --primary-color: #6610f2;
+  /* Bootstrap Indigo or similar */
+  --secondary-color: #0dcaf0;
+  /* Bootstrap Info */
+
+  --body-bg: #f8f9fa;
+  /* Bootstrap Light */
+}
+
+body {
+  background-color: var(--body-bg);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom Overrides for Premium Feel */
+
+.card {
+  border: none;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+  border-radius: 1rem;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #520dc2;
+  border-color: #520dc2;
+}
+
+.form-control {
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #dee2e6;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(102, 16, 242, 0.25);
+  border-color: var(--primary-color);
+}
+
+.sidebar {
+  min-height: 100vh;
+  box-shadow: 1px 0 0 rgba(0, 0, 0, 0.05);
+}
+
+.nav-link {
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: #495057;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  background-color: rgba(102, 16, 242, 0.05);
+  color: var(--primary-color);
+}
+
+.nav-link.active {
+  background-color: rgba(102, 16, 242, 0.1);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: #6c757d;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.avatar-placeholder {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
