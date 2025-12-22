@@ -67,8 +67,8 @@ const Layout = () => {
               active={location.pathname === "/"}
             />
 
-            {/* Departments — admin + staff */}
-            {(user?.role === "admin" || user?.role === "staff") && (
+            {/* Departments — ONLY admin */}
+            {user?.role === "admin" && (
               <SidebarItem
                 icon={Building2}
                 label="Departments"
@@ -198,7 +198,7 @@ const Layout = () => {
                 active={location.pathname === "/"}
               />
 
-              {(user?.role === "admin" || user?.role === "staff") && (
+              {user?.role === "admin" && (
                 <SidebarItem
                   icon={Building2}
                   label="Departments"

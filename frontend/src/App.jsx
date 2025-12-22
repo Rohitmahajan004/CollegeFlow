@@ -46,11 +46,11 @@ function App() {
             {/* Dashboard (all roles) */}
             <Route index element={<Dashboard />} />
 
-            {/* Admin + Staff */}
+            {/* Admin ONLY */}
             <Route
               path="departments"
               element={
-                <RoleRoute allowedRoles={["admin", "staff"]}>
+                <RoleRoute allowedRoles={["admin"]}>
                   <Departments />
                 </RoleRoute>
               }
